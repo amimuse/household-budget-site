@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget</title>
+<meta name="description" content="HomeLedger: a household budget site for one family — dashboard, spending, budgets, bills, savings goals and reports, all working offline.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/"><span class="brand-mark">◈</span> HomeLedger <small>家计本</small></a>
+  <nav aria-label="Main">
+    <a href="#/">Dashboard</a>
+    <a href="#/add">Add</a>
+    <a href="#/budget">Budgets</a>
+    <a href="#/bills">Bills</a>
+    <a href="#/goals">Goals</a>
+    <a href="#/reports">Reports</a>
+  </nav>
+</header>
+<main id="app"></main>
+<footer>
+  <p>HomeLedger — a fictional household's budget, kept in this browser. No account, no network, no tracking: entries live in localStorage only.</p>
+  <p><button id="reset-data" type="button">Reset to the sample household</button></p>
+</footer>
+</body>
+</html>
