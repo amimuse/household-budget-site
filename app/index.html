@@ -3,26 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HomeLedger — Household Budget</title>
-<meta name="description" content="HomeLedger: a household budget site for one family — dashboard, spending, budgets, bills, savings goals and reports, all working offline.">
+<title>HomeLedger 家計本 — Chen Family Budget: 8 pages, 6 months, 151 transactions, 50/30/20 guide, debt avalanche &amp; CSV export</title>
+<meta name="description" content="HomeLedger 家計本: a household budget site for one family — dashboard, ledger, envelopes, bills, goals, debt payoff, 50/30/20 guide and reports across six months, all working offline.">
 <link rel="stylesheet" href="style.css">
 <script type="module" src="main.js"></script>
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="#/"><span class="brand-mark">◈</span> HomeLedger <small>家计本</small></a>
+  <a class="brand" href="#/"><span class="brand-mark">家計</span> HomeLedger <small>家計本</small></a>
   <nav aria-label="Main">
     <a href="#/">Dashboard</a>
-    <a href="#/add">Add</a>
-    <a href="#/budget">Budgets</a>
+    <a href="#/ledger">Ledger</a>
+    <a href="#/budget">Envelopes</a>
     <a href="#/bills">Bills</a>
     <a href="#/goals">Goals</a>
+    <a href="#/debt">Debt</a>
+    <a href="#/guide">Guide</a>
     <a href="#/reports">Reports</a>
   </nav>
 </header>
 <main id="app"></main>
 <footer>
-  <p>HomeLedger — a fictional household's budget, kept in this browser. No account, no network, no tracking: entries live in localStorage only.</p>
+  <p>HomeLedger 家計本 — a fictional household's budget, kept in this browser. No account, no network, no tracking: entries live in localStorage only. Switch months, export CSV, or start an empty book of your own.</p>
   <p><button id="reset-data" type="button">Reset to the sample household</button></p>
 </footer>
 </body>

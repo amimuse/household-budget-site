@@ -1,4 +1,5 @@
-// HomeLedger entrypoint: hands the site in to make.fun.
+// HomeLedger entrypoint: hands the site in to make.fun. (v2: 8 pages,
+// 151 transactions, debt + guide loaded on demand — see README.md.)
 // It copies app/ and screenshots/ from beside this file into the output
 // directory and writes dossier.json with the vendored make.fun library,
 // which is the summary the judge reads (screenshots, first-load files
